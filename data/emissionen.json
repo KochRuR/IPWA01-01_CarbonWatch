@@ -1,0 +1,42 @@
+[
+  { "land": "Deutschland", "unternehmen": "Auto AG", "emissionen": 120 },
+  { "land": "Deutschland", "unternehmen": "Chemie GmbH", "emissionen": 80 },
+  { "land": "Deutschland", "unternehmen": "EnergieNord", "emissionen": 150 },
+  { "land": "Deutschland", "unternehmen": "LuftTech", "emissionen": 60 },
+  { "land": "Deutschland", "unternehmen": "-", "emissionen": 410 },
+
+  { "land": "USA", "unternehmen": "EnergyCorp", "emissionen": 500 },
+  { "land": "USA", "unternehmen": "SteelWorks", "emissionen": 300 },
+  { "land": "USA", "unternehmen": "TechIndustries", "emissionen": 200 },
+  { "land": "USA", "unternehmen": "SolarCorp", "emissionen": 90 },
+  { "land": "USA", "unternehmen": "-", "emissionen": 1090 },
+
+  { "land": "China", "unternehmen": "Steel Ltd.", "emissionen": 950 },
+  { "land": "China", "unternehmen": "PowerGen", "emissionen": 700 },
+  { "land": "China", "unternehmen": "ChemTech", "emissionen": 400 },
+  { "land": "China", "unternehmen": "GreenPower", "emissionen": 500 },
+  { "land": "China", "unternehmen": "-", "emissionen": 2550 },
+
+  { "land": "Indien", "unternehmen": "PowerGen India", "emissionen": 700 },
+  { "land": "Indien", "unternehmen": "AutoWorks India", "emissionen": 180 },
+  { "land": "Indien", "unternehmen": "Steel India", "emissionen": 320 },
+  { "land": "Indien", "unternehmen": "EcoAuto", "emissionen": 100 },
+  { "land": "Indien", "unternehmen": "-", "emissionen": 1300 },
+
+  { "land": "Frankreich", "unternehmen": "EnergieFrance", "emissionen": 220 },
+  { "land": "Frankreich", "unternehmen": "AutoFrance", "emissionen": 130 },
+  { "land": "Frankreich", "unternehmen": "ChemFrance", "emissionen": 90 },
+  { "land": "Frankreich", "unternehmen": "BioChem", "emissionen": 75 },
+  { "land": "Frankreich", "unternehmen": "-", "emissionen": 515 },
+
+  { "land": "Japan", "unternehmen": "TechJapan", "emissionen": 250 },
+  { "land": "Japan", "unternehmen": "SteelJapan", "emissionen": 350 },
+  { "land": "Japan", "unternehmen": "PowerJapan", "emissionen": 400 },
+  { "land": "Japan", "unternehmen": "EcoTech", "emissionen": 120 },
+  { "land": "Japan", "unternehmen": "-", "emissionen": 1120 },
+
+  { "land": "Brasilien", "unternehmen": "AgroBrasil", "emissionen": 150 },
+  { "land": "Brasilien", "unternehmen": "EnergyBrasil", "emissionen": 200 },
+  { "land": "Brasilien", "unternehmen": "BioEnergy", "emissionen": 80 },
+  { "land": "Brasilien", "unternehmen": "-", "emissionen": 430 }
+]

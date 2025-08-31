@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+
+    <!-- Titel und Favicon -->
+    <title>Carbon Watch</title>
+    <link rel="icon" type="image/png" href="../images/logo.png" />
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+
+    <!-- Google Font Roboto -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto+Serif:ital,opsz,wght@0,8..144,100..900;1,8..144,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- jQuery -->
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.js"
+      integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4="
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- DataTables CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.datatables.net/2.3.3/css/dataTables.dataTables.min.css"
+    />
+
+    <!-- DataTables JS -->
+    <script src="https://cdn.datatables.net/2.3.3/js/dataTables.min.js"></script>
+
+    <!-- Eigenes CSS -->
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body class="d-flex flex-column min-vh-100">
+    <!-- Header -->
+    <div id="header"></div>
+
+    <!-- Content -->
+    <main class="d-flex flex-fill">
+      <!-- Sidebar -->
+      <nav
+        id="sidebar"
+        class="d-none d-md-block py-5 bg-success"
+        style="min-width: 200px"
+      >
+        <ul class="nav flex-column sidebar-links">
+          <li class="nav-item">
+            <a
+              class="nav-link fw-bold fs-5 bg-gradient text-bg-success shadow rounded-2 font-roboto-condensed my-1 text-center"
+              href="#header"
+              >Nach oben</a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              class="nav-link fw-bold fs-5 bg-gradient text-bg-success shadow rounded-2 font-roboto-condensed my-1 text-center"
+              href="#emissionsdaten"
+              >Emissionsdaten</a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              class="nav-link fw-bold fs-5 bg-gradient text-bg-success shadow rounded-2 font-roboto-condensed my-1 text-center"
+              href="#faq"
+              >FAQ</a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              class="nav-link fw-bold fs-5 bg-gradient text-bg-success shadow rounded-2 font-roboto-condensed my-1 text-center"
+              href="#methodik"
+              >Methodik</a
+            >
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Tabelle -->
+      <div class="container my-4 flex-grow-1">
+        <section id="emissionsdaten">
+          <h1 class="mb-3 type-color fw-bold font-roboto-condensed">
+            Emissionsdaten
+          </h1>
+          <div class="table-responsive">
+            <table
+              id="emissionsTable"
+              class="table table-striped table-bordered table-hover"
+            >
+              <thead class="table-success">
+                <tr>
+                  <th class="font-roboto-condensed">Land</th>
+                  <th class="font-roboto-condensed">Unternehmen</th>
+                  <th class="font-roboto-condensed">
+                    Emissionen (Mio. t/Jahr)
+                  </th>
+                </tr>
+              </thead>
+              <tbody id="tableBody" class="font-roboto">
+                <!-- JS füllt die Zeilen hier -->
+              </tbody>
+            </table>
+            <p class="font-roboto fw-light">
+              Hinweis: Alle Daten sind fiktiv und dienen ausschließlich zu
+              Studienzwecken.
+            </p>
+          </div>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq" class="mt-5 pt-5">
+          <h2 class="type-color font-roboto-condensed">FAQ</h2>
+          <p class="font-roboto">
+            Hier beantworten wir häufige Fragen zu den Emissionsdaten und zur
+            Nutzung der Webseite.
+          </p>
+          <h4 class="type-color font-roboto-condensed">
+            Was sind CO₂-Emissionen?
+          </h4>
+          <p class="font-roboto">
+            CO₂-Emissionen bezeichnen die Freisetzung von Kohlendioxid durch
+            menschliche Aktivitäten wie Verkehr, Energieerzeugung oder
+            Industrieprozesse. Sie gelten als ein wesentlicher Treiber des
+            Klimawandels.
+          </p>
+          <h4 class="type-color font-roboto-condensed">
+            Woher stammen die Emissionsdaten?
+          </h4>
+          <p class="font-roboto">
+            Die auf dieser Webseite dargestellten Daten sind fiktiv und dienen
+            ausschließlich Studienzwecken. In realen Anwendungen würden
+            offizielle Datenquellen wie Umweltorganisationen,
+            Forschungsinstitute oder staatliche Stellen genutzt.
+          </p>
+          <h4 class="type-color font-roboto-condensed">
+            Wie aktuell sind die Daten?
+          </h4>
+          <p class="font-roboto">
+            Da es sich um fiktive Werte handelt, erfolgen keine regelmäßigen
+            Aktualisierungen. Bei realen Datenquellen ist eine kontinuierliche
+            Aktualisierung jedoch entscheidend, um aussagekräftige Analysen zu
+            ermöglichen.
+          </p>
+          <h4 class="type-color font-roboto-condensed">
+            Kann ich die Daten herunterladen oder exportieren?
+          </h4>
+          <p class="font-roboto">
+            Derzeit ist kein Download oder Export der Daten möglich. Diese
+            Funktion könnte in zukünftigen Versionen ergänzt werden.
+          </p>
+          <h4 class="type-color font-roboto-condensed">
+            Wie kann ich Feedback geben oder Fragen stellen?
+          </h4>
+          <p class="font-roboto">
+            Ein <a href="kontakt.html">Kontaktformular</a> ist integriert. Da
+            die Webseite jedoch ausschließlich zu Studienzwecken erstellt wurde,
+            werden keine Daten über den Browser hinaus übertragen.
+          </p>
+        </section>
+
+        <!-- Methodik -->
+        <section id="methodik" class="mt-5 pt-5">
+          <h2 class="type-color font-roboto-condensed">Methodik</h2>
+          <p class="font-roboto">
+            Diese Sektion erklärt, wie die Emissionsdaten erhoben und berechnet
+            wurden.
+          </p>
+          <h4 class="type-color font-roboto-condensed">Datenquellen</h4>
+          <p class="font-roboto">
+            Alle dargestellten Werte sind fiktiv und ausschließlich für
+            Studienzwecke erstellt.
+          </p>
+          <h4 class="type-color font-roboto-condensed">
+            Berechnung der CO₂-Emissionen
+          </h4>
+          <p class="font-roboto">
+            Die Emissionen werden als CO₂-Äquivalente (CO₂e) in Megatonnen (Mt)
+            dargestellt. Diese Einheit ermöglicht den Vergleich
+            unterschiedlicher Treibhausgase auf einer gemeinsamen Basis.
+          </p>
+          <h4 class="type-color font-roboto-condensed">
+            Sortierung und Filterung
+          </h4>
+          <p class="font-roboto">
+            Die implementierte Tabelle erlaubt eine Sortierung nach Ländern,
+            Unternehmen und Emissionswerten. Zusätzlich können Daten gefiltert
+            werden, um Analysen und Vergleiche zu erleichtern.
+          </p>
+          <h4 class="type-color font-roboto-condensed">Begrenzungen</h4>
+          <p class="font-roboto">
+            Da es sich um fiktionale Daten handelt, ersetzen sie keine
+            offiziellen Emissionsberichte und sollten nur zu Studienzwecken
+            genutzt werden.
+          </p>
+          <h4 class="type-color font-roboto-condensed">
+            Zukünftige Erweiterungen
+          </h4>
+          <p class="font-roboto">
+            In zukünftigen Versionen könnten echte Datenquellen eingebunden und
+            weitergehende Analysen sowie Visualisierungen ergänzt werden.
+          </p>
+        </section>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <div id="footer"></div>
+    <!-- Bootstrap JS -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- Eigenes JS -->
+    <script src="../javascript/script.js"></script>
+  </body>
+</html>
